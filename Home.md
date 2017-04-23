@@ -12,6 +12,7 @@ In the dropdown menu, you will see a list of connected COM ports (or zero, if no
 
 To start recording the resistance, click on RECORD.  The screen will turn green when it is recording. To stop recording, push STOP_RECORDING.  The screen will turn red. You can record again, and stop recording as many times as you would like.  To exit the program, you can push the 'q' button on the keyboard (or just close the program down).
 
+If you select the wrong COM port, you will need to restart the program.
 
 
 
