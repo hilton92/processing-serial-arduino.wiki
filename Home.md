@@ -4,6 +4,10 @@ This is a simple project.  The Processing code defines a program that opens in a
 
 The window should look like this:
 
+![](https://github.com/hilton92/processing-serial-arduino/blob/master/Arduino_Serial_to_File.JPG)
+
+
+
 
 
 
