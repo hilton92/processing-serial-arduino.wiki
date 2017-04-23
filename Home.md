@@ -4,7 +4,7 @@ This is a simple project.  The Processing code defines a program that opens in a
 
 The window should look like this:
 
-https://github.com/hilton92/processing-serial-arduino/blob/master/Processing_arduino_serial.JPG
+![](https://github.com/hilton92/processing-serial-arduino/blob/master/Processing_arduino_serial.JPG)
 
 The Arduino code is beyond simple: read in an analog value from A0, and Serial.write() it.
 
