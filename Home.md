@@ -6,6 +6,11 @@ The window should look like this:
 
 ![](https://github.com/hilton92/processing-serial-arduino/blob/master/Arduino_Serial_to_File.JPG)
 
+The Arduino code is beyond simple: read in an analog value from A0, and Serial.write() it.
+
+In the dropdown menu, you will see a list of connected COM ports (or zero, if none are connected).  Select the COM port that corresponds to the Arduino.  
+
+
 
 
 
